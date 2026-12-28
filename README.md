@@ -1,4 +1,4 @@
-# Machine Learning Practice 
+# Machine Learning Practice
 
 A collection of **Machine Learning algorithms and techniques** practiced on different datasets. This repository documents my hands-on learning in **Data Preprocessing, EDA, Supervised Learning, Unsupervised Learning, and Model Evaluation**.
 
